@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact us | WabiSabi</title>
+  <meta name="description" content="Contact Wabi Sabi for wasabi price lists, samples and wholesale orders.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23c5d9a0'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Gloock&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">WabiSabi</a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="about.html">About</a>
+    <a href="what-we-offer.html">What we offer</a>
+    <a href="wasabi.html">Wasabi</a>
+    <a href="farmers.html">Farmers</a>
+    <a href="our-story.html">Our story</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+<main>
+
+  <section class="contact">
+    <h2>Contact us</h2>
+    <p class="shop-note">Contact us for more details</p>
+
+    <form class="contact-form" action="https://formspree.io/f/mgakbrwk" method="POST">
+      <input type="hidden" name="_next" value="https://YOUR_DOMAIN/form-submitted.html">
+
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+
+      <div class="field">
+        <label for="inquiry">Inquiry</label>
+        <textarea id="inquiry" name="inquiry" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="button">Send inquiry</button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <p><a href="mailto:wabisabi.imports@gmail.com">wabisabi.imports@gmail.com</a><span class="sep">|</span><a href="tel:+12536005695">+1 (253) 600-5695</a></p>
+  <p class="copy">&copy; <span id="year"></span> WabiSabi</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
